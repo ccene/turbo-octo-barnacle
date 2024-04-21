@@ -1,37 +1,42 @@
 .btn {
   font-family: "Nunito Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  font-weight: 700;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: normal;
   border: 0;
-  border-radius: 3em;
+  border-radius: 4px;
   cursor: pointer;
-  display: inline-block;
-  line-height: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 280px;
+  height: 45px;
+  padding: 0 20px;
+}
+@media only screen and (min-width: 525px) {
+  .btn {
+    font-size: 22px;
+    width: 340px;
+    height: 50px;
+  }
+}
+@media only screen and (min-width: 811px) {
+  .btn {
+    font-size: 20px;
+    width: 350px;
+    height: 55px;
+  }
 }
 
 .btn--primary {
-  color: #010101;
-  background-color: #f3b711;
+  color: #182745;
+  background-color: #FCD900;
 }
 
 .btn--secondary {
   color: #333;
   background-color: transparent;
   box-shadow: rgba(0, 0, 0, 0.15) 0px 0px 0px 1px inset;
-}
-
-.btn--small {
-  font-size: 12px;
-  padding: 10px 16px;
-}
-
-.btn--medium {
-  font-size: 14px;
-  padding: 11px 20px;
-}
-
-.btn--large {
-  font-size: 16px;
-  padding: 12px 24px;
 }
 
 input {

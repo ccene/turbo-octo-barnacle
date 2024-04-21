@@ -1,5 +1,5 @@
 import './header.css';
-import { createButton } from '../components/btn/Btn';
+import { createButton } from '../btn/Btn';
 
 export const createHeader = ({ user, onLogout, onLogin, onCreateAccount }) => {
   const header = document.createElement('header');

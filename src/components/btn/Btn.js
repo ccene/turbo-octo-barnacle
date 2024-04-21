@@ -1,10 +1,8 @@
 import './btn.css';
 
 export const createButton = ({
-  primary = false,
-  size = 'medium',
-  backgroundColor,
   label,
+  variant,
   type,
   onClick,
   project,
@@ -13,10 +11,10 @@ export const createButton = ({
   btn.type = type;
   btn.innerText = label;
   btn.addEventListener('click', onClick);
-  
+
 
   const mode = primary ? 'btn--primary' : 'btn--secondary';
-  btn.className = ['btn', `btn--${size}`, mode].join(' ');
+  btn.className = ['btn', `btn--${variant}`, mode].join(' ');
 
   switch (project) {
     case 'DIG-0':

@@ -1,0 +1,14 @@
+@mixin device ($breakpoint) {
+	@if $breakpoint == tablet {
+		@media only screen and (min-width: 525px) {
+			@content;
+		}
+	}
+	@if $breakpoint == desktop {
+		@media only screen and (min-width: 811px) {
+			@content;
+		}
+	}
+}
+$primary-yellow: #FCD900;
+$primary-blue: #182745;
