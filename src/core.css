@@ -12,12 +12,17 @@
   width: 280px;
   height: 45px;
   padding: 0 20px;
+  margin: 10px;
+}
+.btn:hover {
+  border: 2px solid #745605;
 }
 @media only screen and (min-width: 525px) {
   .btn {
     font-size: 22px;
     width: 340px;
     height: 50px;
+    margin: 15px;
   }
 }
 @media only screen and (min-width: 811px) {
@@ -25,6 +30,7 @@
     font-size: 20px;
     width: 350px;
     height: 55px;
+    margin: 20px;
   }
 }
 
@@ -34,24 +40,62 @@
 }
 
 .btn--secondary {
-  color: #333;
-  background-color: transparent;
+  color: #182745;
+  background-color: #91bbf1;
   box-shadow: rgba(0, 0, 0, 0.15) 0px 0px 0px 1px inset;
+}
+.btn--secondary:hover {
+  border: 2px solid #182745;
+}
+
+form {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+form .form-group {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+label {
+  display: block;
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+@media only screen and (min-width: 525px) {
+  label {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+}
+@media only screen and (min-width: 811px) {
+  label {
+    font-size: 24px;
+  }
 }
 
 input {
-  background-color: bisque;
+  border: 3px solid #182745;
+  border-radius: 5px;
+  color: #182745;
+  font-size: 16px;
+  height: 30px;
+  padding-left: 5px;
 }
-
-.inp--primary {
-  color: #010101;
-  background-color: #f3b711;
+@media only screen and (min-width: 525px) {
+  input {
+    font-size: 20px;
+    height: 35px;
+    padding-left: 10px;
+  }
 }
-
-.inp--secondary {
-  color: #333;
-  background-color: transparent;
-  box-shadow: rgba(0, 0, 0, 0.15) 0px 0px 0px 1px inset;
+@media only screen and (min-width: 811px) {
+  input {
+    font-size: 24px;
+  }
 }
 
 /*# sourceMappingURL=core.css.map */

@@ -1,13 +1,18 @@
-input {
-  background-color: bisque;
-}
+@use "./../../../assets/_library.scss" as *;
 
-.inp--primary {
-  color: #010101;
-  background-color: #f3b711;
-}
-.inp--secondary {
-  color: #333;
-  background-color: transparent;
-  box-shadow: rgba(0, 0, 0, 0.15) 0px 0px 0px 1px inset;
+input {
+  border: 3px solid $primary-blue;
+  border-radius: $border-radius-base;
+  color: $primary-blue;
+  font-size: $font-size-base;
+  height: 30px;
+  padding-left: 5px;
+  @include device(tablet) {
+    font-size: $font-size-tablet;
+    height: 35px;
+    padding-left: 10px;
+  }
+  @include device(desktop) {
+    font-size: $font-size-desktop;
+  }
 }

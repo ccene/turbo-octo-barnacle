@@ -12,12 +12,17 @@
   width: 280px;
   height: 45px;
   padding: 0 20px;
+  margin: 10px;
+}
+.btn:hover {
+  border: 2px solid #745605;
 }
 @media only screen and (min-width: 525px) {
   .btn {
     font-size: 22px;
     width: 340px;
     height: 50px;
+    margin: 15px;
   }
 }
 @media only screen and (min-width: 811px) {
@@ -25,6 +30,7 @@
     font-size: 20px;
     width: 350px;
     height: 55px;
+    margin: 20px;
   }
 }
 
@@ -34,9 +40,12 @@
 }
 
 .btn--secondary {
-  color: #333;
-  background-color: transparent;
+  color: #182745;
+  background-color: #91bbf1;
   box-shadow: rgba(0, 0, 0, 0.15) 0px 0px 0px 1px inset;
+}
+.btn--secondary:hover {
+  border: 2px solid #182745;
 }
 
 /*# sourceMappingURL=btn.css.map */

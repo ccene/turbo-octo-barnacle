@@ -1,0 +1,27 @@
+@use "./../../assets/_library.scss" as *;
+form {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+}
+
+label {
+  display: block;
+  font-size: $font-size-base;
+  margin-bottom: 5px;
+
+  @include device(tablet) {
+    font-size: $font-size-tablet;
+    margin-bottom: 10px;
+  }
+  @include device(desktop) {
+    font-size: $font-size-desktop;
+  }
+}

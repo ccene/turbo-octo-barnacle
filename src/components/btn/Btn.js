@@ -12,9 +12,7 @@ export const createButton = ({
   btn.innerText = label;
   btn.addEventListener('click', onClick);
 
-
-  const mode = primary ? 'btn--primary' : 'btn--secondary';
-  btn.className = ['btn', `btn--${variant}`, mode].join(' ');
+  btn.className = ['btn', `btn--${variant}`].join(' ');
 
   switch (project) {
     case 'DIG-0':

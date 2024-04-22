@@ -6,17 +6,15 @@
           content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Turbo Octo Barnacle</title>
-    <link rel="stylesheet" type="text/css" href="./src/core.css">
+    <link rel="stylesheet" type="text/css" href="../storybook/src/core.css">
 </head>
 <body>
-<h1>Turbo Octo Barnacle</h1>
-<form action="./src/index.html">
-    <input type="submit" class="btn btn--medium btn--primary" value="Go to Forms" />
-</form>
-<br>
-<form action="./storybook-static/index.html">
-    <input type="submit" class="btn btn--medium btn--primary" value="Go to Storybook" />
-</form>
+    <h1>Turbo Octo Barnacle</h1>
+    <form>
+        <button type="button" class="btn btn--primary" onclick="goToForms()">Go to Forms</button>
+        <button type="button" class="btn btn--primary" onclick="goToStorybook()">Go to Storybook</button>
+    </form>
 
+    <script src="../storybook/src/index.js"></script>
 </body>
 </html>
