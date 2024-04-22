@@ -1,5 +1,9 @@
 function goBack() {
-    window.location.href = "/index.html";
+    window.location.href = "./index.html";
+}
+function checkStringInURL() {
+    const targetString = "turbo-octo-barnacle";
+    return window.location.href.includes(targetString);
 }
 const targetURL = "https://ccene.github.io/turbo-octo-barnacle/";
 function goToForms() {
