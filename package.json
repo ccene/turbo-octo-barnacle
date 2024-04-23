@@ -4,6 +4,7 @@
   "description": "A simple storybook proj",
   "main": "index.js",
   "devDependencies": {
+    "@storybook/addon-a11y": "7.6.8",
     "@storybook/addon-essentials": "^7.6.8",
     "@storybook/addon-interactions": "^7.6.8",
     "@storybook/addon-links": "^7.6.8",

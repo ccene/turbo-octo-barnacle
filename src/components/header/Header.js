@@ -28,15 +28,14 @@ export const createHeader = ({ user, onLogout, onLogin, onCreateAccount }) => {
   if (user) {
     const welcomeMessage = `<span class="welcome">Welcome, <b>${user.name}</b>!</span>`;
     account.innerHTML = welcomeMessage;
-    account.appendChild(createButton({ size: 'small', label: 'Log out', onClick: onLogout }));
+    account.appendChild(createButton({ label: 'Log out', variant:'secondary' , onClick: onLogout }));
   } else {
-    account.appendChild(createButton({ size: 'small', label: 'Log in', onClick: onLogin }));
+    account.appendChild(createButton({ label: 'Log in', variant:'primary' , onClick: onLogin }));
     account.appendChild(
       createButton({
-        size: 'small',
         label: 'Sign up',
         onClick: onCreateAccount,
-        primary: true,
+        variant:'primary' ,
       })
     );
   }
