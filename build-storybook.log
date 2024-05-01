@@ -1,0 +1,32 @@
+yarn run v1.22.19
+$ storybook build --output-dir C:\Users\cosmi\AppData\Local\Temp\chromatic--26752-3ylXQ2IJnhUt
+@storybook/cli v7.6.8
+
+info => Cleaning outputDir: C:\Users\cosmi\AppData\Local\Temp\chromatic--26752-3ylXQ2IJnhUt
+info => Loading presets
+info => Building manager..
+info => Manager built (210 ms)
+info => Building preview..
+info => Copying static files: C:\Users\cosmi\Documents\fo\storybook\node_modules\@storybook\manager\static at C:\Users\cosmi\AppData\Local\Temp\chromatic--26752-3ylXQ2IJnhUt\sb-common-assets
+WARN No story files found for the specified pattern: src\**\*.mdx
+info Using SWC compiler
+info Addon-docs: using MDX2
+info => Using implicit CSS loaders
+info => Using default Webpack5 setup
+WARN asset size limit: The following asset(s) exceed the recommended size limit (244 KiB).
+WARN This can impact web performance.
+WARN Assets: 
+WARN   115.28ed0eca.iframe.bundle.js (781 KiB)
+WARN   426.3b3e93d4.iframe.bundle.js (581 KiB)
+WARN   575.890806a1.iframe.bundle.js (387 KiB)
+WARN   784.d0f21611.iframe.bundle.js (856 KiB)
+WARN entrypoint size limit: The following entrypoint(s) combined asset size exceeds the recommended limit (244 KiB). This can impact web performance.
+WARN Entrypoints:
+WARN   main (400 KiB)
+WARN       runtime~main.c2624930.iframe.bundle.js
+WARN       575.890806a1.iframe.bundle.js
+WARN       main.4b92b6c4.iframe.bundle.js
+WARN 
+info => Preview built (4.83 s)
+info => Output directory: C:\Users\cosmi\AppData\Local\Temp\chromatic--26752-3ylXQ2IJnhUt
+Done in 8.34s.
