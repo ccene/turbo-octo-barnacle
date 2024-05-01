@@ -1,27 +1,32 @@
 import './btn.css';
+  export const createButton = ({
+                                   label,
+                                   variant,
+                                   version,
+                                   onClick,
+                                   project,
+                               }) => {
+      const btn = document.createElement('button');
+      btn.innerText = label;
 
-export const createButton = ({
-  label,
-  variant,
-  type,
-  onClick,
-  project,
-}) => {
-  const btn = document.createElement('button');
-  btn.type = type;
-  btn.innerText = label;
-  btn.addEventListener('click', onClick);
+      const handleClick = () => {
+          btn.innerText = 'Please Wait...';
+          if (typeof onClick === 'function') {
+              onClick();
+          }
+      }
 
-  btn.className = ['btn', `btn--${variant}`].join(' ');
+      btn.addEventListener('click', handleClick);
 
-  switch (project) {
-    case 'DIG-0':
-      break;
-    case 'DIG-1':
-      btn.setAttribute('asp-for','ViewModel.Potato')
-      break;
-  }
+      btn.classList.add('btn', `btn--${variant}`, `${version}`);
 
+      switch (project) {
+          case 'DIG-1':
+              btn.setAttribute('asp-for', 'ViewModel.DataEntryPoint')
+              break;
+          default:
+              break;
+      }
 
-  return btn;
-};
+      return btn;
+  };

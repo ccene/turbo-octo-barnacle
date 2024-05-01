@@ -1,3 +1,11 @@
+@use "sass:selector";
+
+@mixin unify-parent($child) {
+  @at-root #{selector.unify(&, $child)} {
+	@content;
+  }
+}
+
 @mixin device ($breakpoint) {
 	@if $breakpoint == tablet {
 		@media only screen and (min-width: 525px) {
@@ -10,10 +18,14 @@
 		}
 	}
 }
+
 //Colour
 $primary-yellow: #FCD900;
 $primary-blue: #182745;
 $secondary-blue: #91bbf1;
+$secondary-yellow: #685C12;
+$funky-pink: #d415e5;
+$funky-green: #18b461;
 //Sizing
 $border-radius-base: 5px;
 $font-size-base: 16px;

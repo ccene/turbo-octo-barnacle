@@ -6,13 +6,16 @@ input {
   color: $primary-blue;
   font-size: $font-size-base;
   height: 30px;
+  max-width: 280px;
   padding-left: 5px;
   @include device(tablet) {
     font-size: $font-size-tablet;
     height: 35px;
     padding-left: 10px;
+    max-width: 400px;
   }
   @include device(desktop) {
     font-size: $font-size-desktop;
+    max-width: 450px;
   }
 }

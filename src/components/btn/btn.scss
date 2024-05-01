@@ -3,7 +3,7 @@
 .btn {
   font-family: 'Nunito Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
   font-weight: 400;
-  font-size: 16px;
+  font-size: $font-size-base;
   line-height: normal;
   border: 0;
   border-radius: 4px;
@@ -20,28 +20,46 @@
   }
 
   @include device(tablet) {
-	font-size: 22px;
+	font-size: $font-size-tablet;
 	width: 340px;
 	height: 50px;
 	margin: 15px;
   }
   @include device(desktop) {
-	font-size: 20px;
+	font-size: $font-size-desktop;
 	width: 350px;
 	height: 55px;
 	margin: 20px;
   }
-}
-.btn--primary {
-  color: $primary-blue;
-  background-color: $primary-yellow;
-}
-.btn--secondary {
-  color: $primary-blue;
-  background-color: $secondary-blue;
-  box-shadow: rgba(0, 0, 0, 0.15) 0px 0px 0px 1px inset;
-  &:hover{
-	border: 2px solid $primary-blue;
+  &.btn--primary {
+	color: $primary-blue;
+	background-color: $primary-yellow;
+	&:hover{
+	  border: 2px solid $primary-blue;
+	}
+  }
+  &.btn--secondary {
+	color: $primary-blue;
+	background-color: $secondary-blue;
+	box-shadow: rgba(0, 0, 0, 0.15) 0px 0px 0px 1px inset;
+	&:hover{
+	  border: 2px solid $primary-blue;
+	}
+  }
+
+  &.v1 {
+
+  }
+  &.v2 {
+	box-shadow: 0 4px 4px 0 rgba(0,0,0,0.4);
+	@include unify-parent(".btn--primary") {
+	  color: #ffffff;
+	  background-color: $funky-pink
+	}
+	@include unify-parent(".btn--secondary") {
+	  background-color: $funky-green
+	}
   }
 }
+
 

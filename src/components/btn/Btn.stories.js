@@ -17,32 +17,42 @@ export default {
     },
     variant:{
       control: { type: 'select' },
-      options: ['primary', 'secondary', 'success', 'danger']
-    },
-    type: {
-      control: { type: 'select' },
-      options: ['button', 'submit', 'reset']
+      options: ['primary', 'secondary']
     },
     project: {
       control:{type: 'select'},
       options: ['DIG-0','DIG-1']
     },
-    onClick: { action: 'onClick' },
 
   },
 };
 
 // More on writing stories with args: https://storybook.js.org/docs/writing-stories/args
-export const V1 = {
+export const v1 = {
   args: {
-    version: V1,
+    version: 'v1',
+    variant: 'primary',
     label: 'Button',
   },
 };
-
-export const V2 = {
+export const v1Secondary = {
   args: {
-    version: V2,
+    version: 'v1',
+    variant: 'secondary',
+    label: 'Button',
+  },
+};
+export const v2 = {
+  args: {
+    version: 'v2',
+    variant: 'primary',
+    label: 'Button',
+  },
+};
+export const v2Secondary = {
+  args: {
+    version: 'v2',
+    variant: 'secondary',
     label: 'Button',
   },
 };
