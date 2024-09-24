@@ -2,20 +2,25 @@
 
 input {
   border: 3px solid $primary-blue;
-  border-radius: $border-radius-base;
+  border-radius: 10px;
   color: $primary-blue;
   font-size: $font-size-base;
-  height: 30px;
+  height: 35px;
   max-width: 280px;
   padding-left: 5px;
   @include device(tablet) {
     font-size: $font-size-tablet;
-    height: 35px;
+    height: 45px;
     padding-left: 10px;
     max-width: 400px;
   }
   @include device(desktop) {
     font-size: $font-size-desktop;
-    max-width: 450px;
+    height: 55px;
+    max-width: 400px;
+  }
+
+  &.inp--checkbox{
+    border: 2px solid $funky-pink;
   }
 }

@@ -10,9 +10,17 @@ export default {
         return createInput({ name, ...args });
     },
     argTypes: {
-        backgroundColor: { control: 'color' },
         name: { control: 'text' },
         id: { control: 'text' },
+        placeholder: { control: 'text' },
+        version: {
+            control: { type: 'select' },
+            options: ['v1', 'v2']
+        },
+        variant:{
+            control: { type: 'select' },
+            options: ['primary', 'secondary']
+        },
         type: {
             control: { type: 'select' },
             options: ['text', 'radio', 'checkbox']
@@ -22,7 +30,6 @@ export default {
             options: ['DIG-0','DIG-1']
         },
         onClick: { action: 'onClick' },
-        primary: { control: 'boolean' },
     },
 };
 

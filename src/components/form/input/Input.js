@@ -1,29 +1,28 @@
 import './input.css';
 
 export const createInput = ({
-                                 primary = false,
-                                 size = 'medium',
-                                 backgroundColor,
-                                 id,
-                                 type,
-                                 onClick,
-                                 project,
+                                variant,
+                                version,
+                                placeholder,
+                                id,
+                                type,
+                                onClick,
+                                project,
                              }) => {
     const inp = document.createElement('input');
     inp.type = type;
     inp.name = name;
     inp.id = id;
+    inp.placeholder = placeholder;
+
     inp.addEventListener('click', onClick);
 
-
-    const mode = primary ? 'inp--primary' : 'inp--secondary';
-    inp.className = ['inp', `inp--${size}`, mode].join(' ');
-
+    inp.classList.add('inp', `inp--${type}`, `inp--${variant}`, `${version}`);
     switch (project) {
-        case 'DIG-0':
-            break;
         case 'DIG-1':
-            inp.setAttribute('asp-for','ViewModel.Potato')
+            inp.setAttribute('asp-for','ViewModel.Potato');
+            break;
+        default:
             break;
     }
 

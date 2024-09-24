@@ -1,1 +1,120 @@
-.btn{font-family:"Nunito Sans","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:400;font-size:16px;line-height:normal;border:0;border-radius:4px;cursor:pointer;display:flex;justify-content:center;align-items:center;width:280px;height:45px;padding:0 20px;margin:10px}.btn:hover{border:2px solid #745605}@media only screen and (min-width: 525px){.btn{font-size:20px;width:340px;height:50px;margin:15px}}@media only screen and (min-width: 811px){.btn{font-size:24px;width:350px;height:55px;margin:20px}}.btn.btn--primary{color:#182745;background-color:#fcd900}.btn.btn--primary:hover{border:2px solid #182745}.btn.btn--secondary{color:#182745;background-color:#91bbf1;box-shadow:rgba(0,0,0,.15) 0px 0px 0px 1px inset}.btn.btn--secondary:hover{border:2px solid #182745}.btn.v2{box-shadow:0 4px 4px 0 rgba(0,0,0,.4)}.btn.v2.btn--primary{color:#fff;background-color:#d415e5}.btn.v2.btn--secondary{background-color:#18b461}form{padding:15px;display:flex;flex-direction:column;justify-content:center}form .form-group{display:flex;flex-direction:column;justify-content:flex-start}label{display:block;font-size:16px;margin-bottom:5px}@media only screen and (min-width: 525px){label{font-size:20px;margin-bottom:10px}}@media only screen and (min-width: 811px){label{font-size:24px}}input{border:3px solid #182745;border-radius:5px;color:#182745;font-size:16px;height:30px;max-width:280px;padding-left:5px}@media only screen and (min-width: 525px){input{font-size:20px;height:35px;padding-left:10px;max-width:400px}}@media only screen and (min-width: 811px){input{font-size:24px;max-width:450px}}
+.btn {
+  font-family: "Nunito Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: normal;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 280px;
+  height: 45px;
+  padding: 0 20px;
+  margin: 10px;
+}
+.btn:hover {
+  border: 2px solid #745605;
+}
+@media only screen and (min-width: 525px) {
+  .btn {
+    font-size: 20px;
+    width: 340px;
+    height: 50px;
+    margin: 15px;
+  }
+}
+@media only screen and (min-width: 811px) {
+  .btn {
+    font-size: 24px;
+    width: 350px;
+    height: 55px;
+    margin: 20px;
+  }
+}
+.btn.btn--primary {
+  color: #182745;
+  background-color: #FCD900;
+}
+.btn.btn--primary:hover {
+  border: 2px solid #182745;
+}
+.btn.btn--secondary {
+  color: #182745;
+  background-color: #91bbf1;
+  box-shadow: rgba(0, 0, 0, 0.15) 0px 0px 0px 1px inset;
+}
+.btn.btn--secondary:hover {
+  border: 2px solid #182745;
+}
+.btn.v2 {
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.4);
+}
+.btn.v2.btn--primary {
+  color: #ffffff;
+  background-color: #d415e5;
+}
+
+.btn.v2.btn--secondary {
+  background-color: #18b461;
+}
+
+form {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+form .form-group {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+label {
+  display: block;
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+@media only screen and (min-width: 525px) {
+  label {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+}
+@media only screen and (min-width: 811px) {
+  label {
+    font-size: 24px;
+  }
+}
+
+input {
+  border: 3px solid #182745;
+  border-radius: 10px;
+  color: #182745;
+  font-size: 16px;
+  height: 35px;
+  max-width: 280px;
+  padding-left: 5px;
+}
+@media only screen and (min-width: 525px) {
+  input {
+    font-size: 20px;
+    height: 45px;
+    padding-left: 10px;
+    max-width: 400px;
+  }
+}
+@media only screen and (min-width: 811px) {
+  input {
+    font-size: 24px;
+    height: 55px;
+    max-width: 400px;
+  }
+}
+input.inp--checkbox {
+  border: 2px solid #d415e5;
+}
+
+/*# sourceMappingURL=core.css.map */
