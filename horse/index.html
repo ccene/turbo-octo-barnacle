@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Three.js Horse</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        overflow: hidden;
+        background: #ccd6dd;
+      }
+      canvas {
+        display: block;
+      }
+      #info {
+        position: fixed;
+        left: 12px;
+        bottom: 12px;
+        color: #2c3438;
+        font: 13px/1.5 system-ui, sans-serif;
+        background: rgba(255, 255, 255, 0.55);
+        padding: 8px 12px;
+        border-radius: 8px;
+        pointer-events: none;
+        backdrop-filter: blur(4px);
+      }
+    </style>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="info"><strong>3D Horse</strong> &mdash; drag to orbit &middot; scroll to zoom &middot; click the horse</div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
