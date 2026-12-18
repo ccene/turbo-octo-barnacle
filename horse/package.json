@@ -1,0 +1,14 @@
+{
+  "name": "threejs-horse",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Realistic interactive 3D horse built procedurally with Three.js",
+  "scripts": {
+    "serve": "python3 -m http.server 8080",
+    "test": "node test/smoke.mjs"
+  },
+  "devDependencies": {
+    "three": "0.160.0"
+  }
+}
